@@ -45,11 +45,16 @@ const Footer = () => {
                   {link.text}
                 </a>
               </li>
+              
             ))}
           </ul>
         </div>
       </div>
+      <div className="mt-10 text-center text-neutral-500 text-sm">
+        © {new Date().getFullYear()} Your Company — All rights reserved.
+      </div>
     </footer>
+    
   );
 };
 
